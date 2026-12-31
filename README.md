@@ -10,11 +10,12 @@ Clean **16:9** frame in the middle, your tools on the sides
 
 </div>
 
+I use it on my personal dotfile too, if you want example with integration : https://github.com/Times-Z/dotfiles
+
 ---
 
 ## Demo
 
-<!-- VIDEO_URL_HERE -->
 https://github.com/user-attachments/assets/8a6aecdc-d9cb-437c-8dca-44b897ac1975
 
 <p align="center"><i>SUPER + SHIFT + S → everything snaps into place. Press again → everything goes back.</i></p>
